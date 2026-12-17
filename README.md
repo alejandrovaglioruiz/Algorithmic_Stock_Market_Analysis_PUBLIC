@@ -70,3 +70,5 @@ The algorithm provides a framework for analysing historical market behaviour thr
 ## Disclaimer
 
 This project is an independent experimental market analysis tool. Historical pattern frequencies do not guarantee future outcomes, and the algorithm does not establish trading profitability or provide financial advice.
+
+For privacy reasons not all files have been uploaded to the repository
